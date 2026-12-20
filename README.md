@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey there, I'm AshleeHusky 🌙
 
-<!--
-**AshleeHusky/AshleeHusky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer · Open to collaborations
 
-Here are some ideas to get you started:
+I'm a hobbyist developer. Learning, building, repeating.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Daily drivers
+
+- Go & PostgreSQL
+- Python
+- Python & FastAPI
+- C & Linux
+- Zig
+- Java & Kotlin
+
+## Languages
+
+- Learning Norwegian & Swedish
+
+## On my radar
+
+- developer tooling
+- CSS
+
+_Always happy to talk shop._
+
+---
+
+_First, solve the problem. Then, write the code. — John Johnson_
